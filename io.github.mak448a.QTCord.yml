@@ -19,7 +19,7 @@ finish-args:
   - --device=dri
   - --talk-name=org.freedesktop.secrets
 modules:
-  - python3-modules.json
+  - python3-requirements.json
   - name: BuildQtcord
     buildsystem: simple
     build-commands:
